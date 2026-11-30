@@ -1,0 +1,2 @@
+-- FASE 3/4: Vistas consolidadas de Empleados, Personas y Clientes.
+-- TODO: implementar vistas conforme al esquema restaurado.
