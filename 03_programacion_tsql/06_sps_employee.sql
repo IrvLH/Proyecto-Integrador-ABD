@@ -1,0 +1,2 @@
+-- SP SELECT: Employee
+-- TODO: implementar consultas y manejo de parámetros.
