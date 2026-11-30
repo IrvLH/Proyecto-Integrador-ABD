@@ -1,0 +1,3 @@
+-- FASE 1: Restauración de AdventureWorks2014
+-- TODO: completar rutas de los archivos .bak y destinos MDF/LDF según el entorno.
+-- Verifica RESTORE FILELISTONLY antes de ejecutar RESTORE DATABASE.
