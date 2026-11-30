@@ -1,0 +1,2 @@
+-- SP INSERT: Customer
+-- TODO: implementar procedimiento almacenado y validaciones (200/400/500).
