@@ -1,0 +1,3 @@
+-- FASE 2: Logins, usuarios, roles y permisos
+-- TODO: definir logins, usuarios, roles funcionales y asignaciones GRANT/DENY.
+-- Sustituir credenciales de ejemplo y no versionar contraseñas reales.
