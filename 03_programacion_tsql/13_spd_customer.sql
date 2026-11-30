@@ -1,0 +1,2 @@
+-- SP DELETE: Customer
+-- TODO: implementar procedimiento almacenado y validaciones (200/400/500).
