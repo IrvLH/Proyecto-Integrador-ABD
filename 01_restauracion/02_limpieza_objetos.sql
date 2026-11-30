@@ -1,0 +1,3 @@
+-- FASE 1: Limpieza de objetos
+-- TODO: implementar eliminación dinámica y segura de procedimientos almacenados predeterminados.
+-- Revisar el alcance antes de ejecutar; no eliminar objetos del sistema.
