@@ -1,0 +1,2 @@
+-- FASE 3/4: UDF escalares: Edad, IVA (16%) y Crédito aprobado.
+-- TODO: implementar funciones y validar NULL, límites y tipos de datos.
