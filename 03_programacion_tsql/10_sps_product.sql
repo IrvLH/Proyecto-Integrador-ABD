@@ -1,0 +1,2 @@
+-- SP SELECT: Product
+-- TODO: implementar consultas y manejo de parámetros.
