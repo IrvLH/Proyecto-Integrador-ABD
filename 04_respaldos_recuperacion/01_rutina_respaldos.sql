@@ -1,0 +1,3 @@
+-- FASE 5: Continuidad del negocio
+-- TODO: implementar BACKUP FULL, DIFFERENTIAL y LOG (.bak/.trn).
+-- Ajustar rutas, validar recovery model y documentar la estrategia de restauración.
