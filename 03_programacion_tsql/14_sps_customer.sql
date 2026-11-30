@@ -1,0 +1,2 @@
+-- SP SELECT: Customer
+-- TODO: implementar consultas y manejo de parámetros.
