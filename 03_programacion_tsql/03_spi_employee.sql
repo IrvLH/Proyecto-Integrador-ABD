@@ -1,0 +1,2 @@
+-- SP INSERT: Employee
+-- TODO: implementar procedimiento almacenado y validaciones (200/400/500).
