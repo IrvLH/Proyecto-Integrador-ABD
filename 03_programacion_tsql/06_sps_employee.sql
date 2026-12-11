@@ -25,6 +25,7 @@ BEGIN
         ISNULL(CAST(OrganizationLevel AS NVARCHAR(20)), N'No especificado') AS OrganizationLevel,
         JobTitle,
         BirthDate,
+        dbo.fn_CalcularEdad(BirthDate) AS Edad,
         MaritalStatus,
         Gender,
         HireDate,
