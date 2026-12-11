@@ -22,6 +22,7 @@ BEGIN
         ReorderPoint,
         StandardCost,
         ListPrice,
+        dbo.fn_CalcularPrecioConIVA(ListPrice) AS PrecioConIVA,
         ISNULL(CAST(Size AS NVARCHAR(20)), N'No especificado') AS Size,
         ISNULL(CAST(SizeUnitMeasureCode AS NVARCHAR(20)), N'No especificado') AS SizeUnitMeasureCode,
         ISNULL(CAST(WeightUnitMeasureCode AS NVARCHAR(20)), N'No especificado') AS WeightUnitMeasureCode,
